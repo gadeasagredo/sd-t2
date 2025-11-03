@@ -1,0 +1,7 @@
+{
+  "requests": [
+    { "name": "Ana", "phone": "+56 9 1111 1111", "party_size": 2, "preferences": "interior,no_fumadores" },
+    { "name": "Luis", "phone": "+56 9 2222 2222", "party_size": 5, "preferences": "exterior" },
+    { "name": "Marta", "phone": "+56 9 3333 3333", "party_size": 10, "preferences": "interior" }
+  ]
+}
