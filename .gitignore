@@ -1,0 +1,13 @@
+# Archivos y carpetas que no se suben
+venv/
+*.pyc
+*.log
+__pycache__/
+*.pb.go
+*.pb.py
+.DS_Store
+.idea/
+.vscode/
+reservas
+cliente
+
