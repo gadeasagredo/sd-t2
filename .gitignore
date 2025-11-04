@@ -10,4 +10,16 @@ __pycache__/
 .vscode/
 reservas
 cliente
+# Entornos virtuales
+venv/
+__pycache__/
+*.pyc
+
+# Binarios Go
+reservas
+cliente
+registro
+
+# Archivos del sistema
+.DS_Store
 
