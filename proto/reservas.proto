@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+package reservas;
+
+service ReservasService {
+  rpc SubmitReservations (ReservationsBatch) returns (Ack);
+}
+
+message ReservationRequest {
+  string name = 1;
+  string phone = 2;
+  int32 party_size = 3;
+  string preferences = 4;
+}
+
+message ReservationsBatch {
+  repeated ReservationRequest requests = 1;
+}
+
+message Ack {
+  bool ok = 1;
+  string message = 2;
+}
+
+option go_package = "example.com/sd-t2/proto;reservas";
+
